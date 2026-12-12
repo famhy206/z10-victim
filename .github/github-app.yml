@@ -2,3 +2,5 @@ automation:
   auto_issue_session: false
   remote_control: false
 scripts: []
+server_ready_pattern: '(?i)(https?://[^ ]+)'
+auto_open_in_browser: true
