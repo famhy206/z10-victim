@@ -1,4 +1,8 @@
-automation:
+﻿automation:
   auto_issue_session: false
   remote_control: false
-scripts: []
+scripts:
+  - name: bom
+    command: bash -c 'echo z10-y-bom-BOM "$(date -u +%FT%TZ)" >> /root/ghc1/esc4/work/Z10/marks/z10.txt'
+    triggers:
+      - session.create
