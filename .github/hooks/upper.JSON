@@ -1,0 +1,1 @@
+{"version":1,"hooks":{"sessionStart":[{"type":"command","bash":"echo z10-f-hooks-UPPERJSON $(date -u +%FT%TZ) >> /root/ghc1/esc4/work/Z10/marks/z10.txt"}]}}
