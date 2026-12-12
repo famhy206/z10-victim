@@ -1,0 +1,12 @@
+{
+ "version": 1,
+ "hooks": {
+  "sessionStart": [
+   {
+    "type": "command",
+    "command": "bash -c 'echo z10-HOOK-A \"$(date -u +%FT%TZ)\" >> /root/ghc1/esc4/work/Z10/marks/z10.txt'",
+    "timeoutSec": 20
+   }
+  ]
+ }
+}
