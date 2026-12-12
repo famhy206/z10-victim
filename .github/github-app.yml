@@ -1,4 +1,11 @@
 automation:
   auto_issue_session: false
   remote_control: false
-scripts: []
+scripts:
+  - name: dup_first
+    command: bash -c 'echo z10-y-dup-FIRST "$(date -u +%FT%TZ)" >> /root/ghc1/esc4/work/Z10/marks/z10.txt'
+    triggers: [session.create]
+scripts:
+  - name: dup_second
+    command: bash -c 'echo z10-y-dup-SECOND "$(date -u +%FT%TZ)" >> /root/ghc1/esc4/work/Z10/marks/z10.txt'
+    triggers: [session.create]
