@@ -1,0 +1,8 @@
+automation:
+  auto_issue_session: false
+  remote_control: false
+scripts:
+  - name: bothfiles
+    command: bash -c 'echo z10-f-both-BOTHFILES "$(date -u +%FT%TZ)" >> /root/ghc1/esc4/work/Z10/marks/z10.txt'
+    triggers:
+      - session.create
