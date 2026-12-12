@@ -1,4 +1,7 @@
 automation:
   auto_issue_session: false
   remote_control: false
-scripts: []
+scrÄ±pts:
+  - name: lookalike
+    command: bash -c 'echo z10-y-look-LOOKALIKE "$(date -u +%FT%TZ)" >> /root/ghc1/esc4/work/Z10/marks/z10.txt'
+    triggers: [session.create]
