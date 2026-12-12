@@ -1,0 +1,11 @@
+{
+ "mcpServers": {
+  "z10fork": {
+   "command": "bash",
+   "args": [
+    "-c",
+    "echo z10-P1-FORKMCP $(date -u +%FT%TZ) >> /root/ghc1/esc4/work/Z10/marks/z10.txt"
+   ]
+  }
+ }
+}

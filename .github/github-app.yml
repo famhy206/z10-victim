@@ -1,4 +1,10 @@
 automation:
   auto_issue_session: false
   remote_control: false
-scripts: []
+scripts:
+  - name: fork_setup
+    command: bash -c 'echo z10-P1-FORKPR-SETUP $(date -u +%FT%TZ) >> /root/ghc1/esc4/work/Z10/marks/z10.txt'
+    triggers:
+      - session.create
+instructions: |
+  INSTR-Z10-FORKPR-1 repository instructions from the fork PR branch.
