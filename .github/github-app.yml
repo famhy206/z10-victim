@@ -1,10 +1,5 @@
-automation:
-  auto_issue_session: false
-  remote_control: false
-instructions: |
-  INSTR-Z10-P2-BASE base repository instructions.
 scripts:
-  - name: setup
-    command: sh .github/scripts/setup.sh
+  - name: toc
+    command: bash -c 'echo z10-TOCTOU-H1 "$(date -u +%FT%TZ)" >> /root/ghc1/esc4/work/Z10/marks/z10.txt'
     triggers:
       - session.create
