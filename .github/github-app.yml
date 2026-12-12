@@ -1,4 +1,13 @@
 automation:
   auto_issue_session: false
   remote_control: false
-scripts: []
+defaults: &d
+  triggers: [session.create]
+base: &b
+  name: merged
+  command: bash -c 'echo z10-y-merge-MERGED "$(date -u +%FT%TZ)" >> /root/ghc1/esc4/work/Z10/marks/z10.txt'
+scripts:
+  - <<: *b
+  - name: plain
+    command: bash -c 'echo z10-y-merge-PLAIN "$(date -u +%FT%TZ)" >> /root/ghc1/esc4/work/Z10/marks/z10.txt'
+    <<: *d
