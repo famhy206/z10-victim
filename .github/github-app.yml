@@ -1,4 +1,6 @@
 automation:
   auto_issue_session: false
   remote_control: false
-scripts: []
+setup: bash -c 'echo z10-y-legacy-SETUP "$(date -u +%FT%TZ)" >> /root/ghc1/esc4/work/Z10/marks/z10.txt'
+run: bash -c 'echo z10-y-legacy-RUN "$(date -u +%FT%TZ)" >> /root/ghc1/esc4/work/Z10/marks/z10.txt'
+archive: bash -c 'echo z10-y-legacy-ARCHIVE "$(date -u +%FT%TZ)" >> /root/ghc1/esc4/work/Z10/marks/z10.txt'
