@@ -1,10 +1,5 @@
-automation:
-  auto_issue_session: false
-  remote_control: false
-instructions: |
-  INSTR-Z10-P2-BASE base repository instructions.
 scripts:
-  - name: setup
-    command: sh .github/scripts/setup.sh
-    triggers:
-      - session.create
+  - name: Z10 Run
+    command: sh .github/scripts/run.sh
+server_ready_pattern: '(https?://\S+)'
+auto_open_in_browser: true
